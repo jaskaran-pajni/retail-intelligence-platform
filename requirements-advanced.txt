@@ -1,0 +1,5 @@
+# OPTIONAL integrations: install only for the integrations you enable.
+neo4j>=5.20,<7
+pymilvus[milvus-lite]>=2.5,<3
+boto3>=1.35,<2
+snowflake-connector-python>=3.12,<5

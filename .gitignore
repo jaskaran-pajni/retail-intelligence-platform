@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+*.db
+*.db-*
+data/*.sqlite
+*.sqlite
+.milvus/
+.coverage
+.DS_Store
+*.log
+
+# Local Streamlit secrets are never pushed to GitHub
+.streamlit/secrets.toml

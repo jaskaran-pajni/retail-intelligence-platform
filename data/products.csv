@@ -1,0 +1,21 @@
+product_id,name,category,price_cents,cost_cents
+P001,Wireless Headphones,Electronics,8999,4800
+P002,Bluetooth Speaker,Electronics,5499,2700
+P003,Mechanical Keyboard,Electronics,11999,6500
+P004,USB-C Hub,Electronics,3999,1750
+P005,Smart Watch,Electronics,16999,10600
+P006,Desk Lamp,Home,3499,1500
+P007,Cotton Throw Blanket,Home,4599,2100
+P008,Ceramic Mug Set,Home,2999,1250
+P009,Air Purifier,Home,14999,9400
+P010,Storage Organizer,Home,2499,1050
+P011,Yoga Mat,Fitness,3299,1340
+P012,Resistance Bands,Fitness,1999,700
+P013,Running Belt,Fitness,2299,900
+P014,Foam Roller,Fitness,2799,1150
+P015,Water Bottle,Fitness,1899,600
+P016,Notebook Set,Office,1599,570
+P017,Ergonomic Mousepad,Office,2199,800
+P018,Planner,Office,1999,680
+P019,Desk Stand,Office,4999,2200
+P020,Monitor Riser,Office,6499,2950

@@ -1,0 +1,13 @@
+# Render Blueprint — public, synthetic-data demo backend.
+# Start command restores idempotent demo SQLite data on each restart.
+services:
+  - type: web
+    name: retail-intelligence-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements-api.txt
+    startCommand: python -m pipeline.bootstrap && uvicorn api.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: DATABASE_URL
+        value: sqlite:///./data/retail.db
